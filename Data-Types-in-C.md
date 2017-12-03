@@ -1,3 +1,5 @@
+[VIDEO](https://www.youtube.com/embed/JFieJW_kZq4)
+
 # Data types in C
 
 In C the data type must be declared for every variable we create.. This is not a general rule for other programming languages as, java, python, etc but is something specific to C, being an older programming language.
