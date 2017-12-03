@@ -18,7 +18,7 @@ In C the data type must be declared for every variable we create.. This is not a
                                ###  Integer Range
 0____________________________________2square31__________________________________2square32-1
 
-*chars
+* chars
   The char data type is used for variables that will store single characters
   Characters always take up 1 byte of memory (8 bits). This means the range of values they can store is necessarily 
   limited to 8 bits worth of information.
@@ -28,7 +28,7 @@ In C the data type must be declared for every variable we create.. This is not a
                                  ### Character Range
  <|-128________________________________________0__________________________________________127|> 
 
-*float
+* float
   The float data type is used for variables that will store floating-point values, also know as real numbers.
   Floating points values always take up 4 byes of memory (32bits)
   Is a little complicated to describe the range of a float, but sufficient is to say with 32 bits of precision, some of   
