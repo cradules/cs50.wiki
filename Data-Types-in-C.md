@@ -1,4 +1,4 @@
-[VIDEO](https://www.youtube.com/embed/JFieJW_kZq4)
+[VIDEO Data Types](https://www.youtube.com/embed/JFieJW_kZq4)
 
 # Data types in C
 
