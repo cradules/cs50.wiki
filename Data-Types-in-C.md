@@ -34,7 +34,49 @@ In C the data type must be declared for every variable we create.. This is not a
   Is a little complicated to describe the range of a float, but sufficient is to say with 32 bits of precision, some of   
   witch might be used for an integer part, we are limited in how precise we can be.
 
-*double
+* double
   The double data type is used for variables that will store floating-points values, also know as real numbers
   The difference is that doubles are _double precision _. They always take up 8 bytes of memory(64bits)
   With additional 32 bits of precision relative to a float, doubles allow us to be specify much more precise real numbers.
+
+* void
+  Void is a type but not a data type
+  Functions can have void return type, witch just means they don't return a value.
+  The parameter list of functions can also be void. It simply means the function take no parameters.
+  For now, think of void more as placeholder for "nothing". It's more complex then that, but this should suffice for the 
+  better part of the course
+
+* bool
+  The bool data type is used for variables that will store a Boolean value. More precisely, they are capable only one of 
+  two values: true and false.
+  Be sure to #include <cs50.h> ([libcs50](https://github.com/cradules/libcs50)) atop your programs if you wish to use the 
+  bool type. 
+
+* string
+  The string datatype is used for variables that will store a series of characters, witch programmers typically calls 
+  strings.
+  Strings include things such as words, sentence, paragraphs, and the like.\
+  Be sure to #include <cs50.h> ([libcs50](https://github.com/cradules/libcs50)) atop your programs if you wish to use the 
+  string type.
+
+* Creating a variable
+  To bring a variable into existence, you need simply specify the data type of the variable and give it a name
+  
+  * int number;
+  * char letter;
+
+  If you wish to create multiple variables of same type, you specify the name once, and then list as many variables of that type as you want
+  * int height, width;
+  * float sqrt2, sqrt3, pi;
+  
+  In general is good practice to only declare variables when you need them.
+  
+* Using a variable
+  After a variable has been declared, is no longer necessary to specify that variable's type(In fact doing so has some unintended consequences!)
+  * int number;  //declaration
+  * number = 17; //assignment
+  * char letter; //declaration
+  * letter = 'H'; //assignment
+If you are simultaneously declaring and setting the value of a variable, (sometimes called initializing), you can consolidate this to on step
+  * int number = 17;  //initialization
+  * char letter = 'H'; //initialization
