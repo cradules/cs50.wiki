@@ -1,6 +1,6 @@
 # Conditional Statements
 
-[Video](https://youtu.be/kTnp_-nyocs)
+[Video Conditional Statements](https://youtu.be/kTnp_-nyocs)
 
 * Conditional expressions allow your programs to make decisions and take different forks in the road, depending on the values of variables of user input.
 * C provides few different ways to implement conditionals expressions (also know as branches) in your programs, some of witch likely look familiar. 
