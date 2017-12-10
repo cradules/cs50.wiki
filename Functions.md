@@ -40,3 +40,15 @@
 * The sum of two integer is going to be an integer as well
 * Given what this function dose, make sure to give it an appropriate name.
 * There are two inputs to this function. There's nothing important about these inputs as far as we know, so giving them simple name is ok
+* A function to multiply two floating points number
+![](https://github.com/cradules/cs50/blob/master/images/float%20mult_two_reals.PNG?raw=true)
+* The product of two float point numbers is also a float point number
+* Let's be sure to give this a relevant name
+* Again, the names of these particular inputs dont's seem to be important, so we can call them anything simple
+* The second step of creating a function is to define it.
+This allows for predictable behavior when a function is called with inputs
+* Let's try to define mult_two_reals(), from a moment ago.
+* A function definition looks almost identical with to a function declaration, with a small change:
+
+![](https://github.com/cradules/cs50/blob/master/images/define_mult_two_reals.PNG?raw=true)
+* How would you fill in this black box?
