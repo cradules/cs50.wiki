@@ -48,7 +48,13 @@
 * The second step of creating a function is to define it.
 This allows for predictable behavior when a function is called with inputs
 * Let's try to define mult_two_reals(), from a moment ago.
-* A function definition looks almost identical with to a function declaration, with a small change:
 
+* A function definition looks almost identical with to a function declaration, with a small change:
 ![](https://github.com/cradules/cs50/blob/master/images/define_mult_two_reals.PNG?raw=true)
-* How would you fill in this black box?
+
+* Function Call
+  * Now that you have created a function, time to use it!
+  * To call a function, simply pass is appropriate arguments and assign its value to something of the correct type
+  * To illustrate this, let's have a look at adder-1.c
+
+
