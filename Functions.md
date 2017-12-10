@@ -11,5 +11,4 @@
     ![](https://github.com/cradules/cs50/blob/master/images/func.PNG?raw=true)
 * Why we call it a black box ?
   * If we aren't writing the functions ourselves, e dont need to know the underlying implementetion
-              * mult(a, b):
-                   output a * b
+https://github.com/cradules/cs50/blob/master/images/multab.PNG?raw=true
