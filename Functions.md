@@ -57,50 +57,7 @@ This allows for predictable behavior when a function is called with inputs
   * To call a function, simply pass is appropriate arguments and assign its value to something of the correct type
   * To illustrate this, let's have a look at adder-1.c
 
-`/ includes`
-
-`#include <cs50.h>`
-
-`#include <stdio.h>`
-
-`// decleare functions`
-
-`int add_two_ints(int a, int b);`
-
-`int main(void)`
-
-`{`
-
-`     //ask for input`
-
-`     printf("Give me and integer: ");`
-
-`     int x = get_int();`
-
-`     printf("Give me another integer: ");`
-
-`     int y = get_int();`
-
-`     // add the two numbers together via function call`
-
-`     int z = add_two_ints(x,y);`
-     
-`     // output resaults`
-
-`     printf("The sum of %i and %i is %i!\n", x, y, z);`
-     
-`}`
-
-`// Function definition`
-
-`int add_two_ints(int a, int b)`
-
-`{`
-     `int sum = a + b;`
-
-     `return sum;`
-
-`}`
+![](https://github.com/cradules/cs50/blob/master/images/adder1.PNG?raw=true)
 
 * Function Miscellany
   *  Recall from data types that functions can sometimes take no inputs. In that case, we declare the function as having a void argument list.
